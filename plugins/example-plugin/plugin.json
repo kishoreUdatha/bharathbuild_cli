@@ -1,0 +1,24 @@
+{
+  "name": "example-plugin",
+  "version": "1.0.0",
+  "description": "Example plugin demonstrating BharathBuild plugin architecture",
+  "author": "BharathBuild",
+  "license": "MIT",
+  "main": "index.js",
+  "provides": {
+    "tools": ["HelloWorld"],
+    "commands": ["greet"]
+  },
+  "config": {
+    "schema": {
+      "greeting": {
+        "type": "string",
+        "description": "Custom greeting message",
+        "default": "Hello"
+      }
+    },
+    "defaults": {
+      "greeting": "Hello"
+    }
+  }
+}
